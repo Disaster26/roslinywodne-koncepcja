@@ -220,7 +220,7 @@ p{margin:0 0 14px}
 .hero{min-height:100vh;min-height:100svh}
 .hero picture img{object-position:50% 30%}
 .hero::after{background:linear-gradient(0deg,rgba(9,26,5,.95) 0%,rgba(9,26,5,.9) 50%,rgba(9,26,5,.82) 60%,rgba(9,26,5,.3) 76%,rgba(9,26,5,.12) 100%)}
-.hero-in{padding-top:max(220px,32svh);padding-bottom:36px}
+.hero-in{padding-top:max(220px,32svh);padding-bottom:60px}
 .hero-txt{position:relative}
 .hero-txt::before{content:"";position:absolute;inset:-40px -20px -36px;z-index:-1;background:linear-gradient(0deg,rgba(9,26,5,.55) 70%,rgba(9,26,5,0) 100%)}
 .hero h1{font-size:clamp(33px,9.4vw,42px)}
@@ -238,10 +238,11 @@ p{margin:0 0 14px}
 .facts b{font-size:26px}
 .cdata dl{grid-template-columns:1fr;gap:2px}
 .cdata dd{margin-bottom:12px}
-.cookies{left:10px;right:10px;bottom:10px;flex-wrap:wrap;padding:12px 14px}
+.cookies{left:10px;right:10px;bottom:10px;flex-wrap:wrap;gap:8px;padding:10px 12px;font-size:13px;line-height:1.35}
 .cookies p{flex:1 1 100%}
-.cookies button{flex:1}
+.cookies button{flex:1;font-size:13.5px;padding:9px 10px}
 }
+@media (max-width:759px) and (max-height:720px){.hero-in{padding-top:180px}}
 </style>
 </head>
 <body>
